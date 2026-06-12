@@ -1,0 +1,25 @@
+{
+  "itemGroup.create_worldtrade.world_trade_tab": "Create: World Trade",
+
+  "block.create_worldtrade.trade_terminal": "Trade Terminal",
+  "block.create_worldtrade.trade_station": "Trade Station",
+
+  "item.create_worldtrade.trade_credit": "Trade Credit",
+  "item.create_worldtrade.trade_credit.value": "Value: %s credits",
+  "item.create_worldtrade.station_linker": "Station Linker",
+  "item.create_worldtrade.station_linker.origin": "Origin: %s, %s, %s",
+  "item.create_worldtrade.station_linker.hint": "Right-click a station to set the route origin",
+
+  "gui.create_worldtrade.balance": "Balance: %s credits",
+
+  "message.create_worldtrade.origin_set": "Route origin set. Right-click a second station to create the route.",
+  "message.create_worldtrade.same_station": "Origin and destination must be different stations.",
+  "message.create_worldtrade.route_created": "Trade route created. Delivery time: ~%s seconds.",
+  "message.create_worldtrade.route_cut": "Trade route(s) cut.",
+  "message.create_worldtrade.route_none": "No routes were attached to this station.",
+  "message.create_worldtrade.route_raided": "A shipment was intercepted by bandits!",
+  "message.create_worldtrade.route_count": "You own %s trade route(s).",
+  "message.create_worldtrade.faction_unknown": "Unknown faction: %s",
+  "message.create_worldtrade.faction_no_buy": "This faction does not buy the item in your hand.",
+  "message.create_worldtrade.sold": "Sold %s item(s) for %s credits."
+}

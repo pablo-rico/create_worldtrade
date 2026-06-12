@@ -1,0 +1,25 @@
+{
+  "itemGroup.create_worldtrade.world_trade_tab": "Create: World Trade",
+
+  "block.create_worldtrade.trade_terminal": "Terminal Comercial",
+  "block.create_worldtrade.trade_station": "Estación Comercial",
+
+  "item.create_worldtrade.trade_credit": "Crédito Comercial",
+  "item.create_worldtrade.trade_credit.value": "Valor: %s créditos",
+  "item.create_worldtrade.station_linker": "Enlazador de Estaciones",
+  "item.create_worldtrade.station_linker.origin": "Origen: %s, %s, %s",
+  "item.create_worldtrade.station_linker.hint": "Clic derecho en una estación para fijar el origen de la ruta",
+
+  "gui.create_worldtrade.balance": "Saldo: %s créditos",
+
+  "message.create_worldtrade.origin_set": "Origen de ruta fijado. Clic derecho en una segunda estación para crear la ruta.",
+  "message.create_worldtrade.same_station": "El origen y el destino deben ser estaciones distintas.",
+  "message.create_worldtrade.route_created": "Ruta comercial creada. Tiempo de entrega: ~%s segundos.",
+  "message.create_worldtrade.route_cut": "Ruta(s) comercial(es) cortada(s).",
+  "message.create_worldtrade.route_none": "No había rutas asociadas a esta estación.",
+  "message.create_worldtrade.route_raided": "¡Un cargamento fue interceptado por bandidos!",
+  "message.create_worldtrade.route_count": "Tienes %s ruta(s) comercial(es).",
+  "message.create_worldtrade.faction_unknown": "Facción desconocida: %s",
+  "message.create_worldtrade.faction_no_buy": "Esta facción no compra el objeto que tienes en la mano.",
+  "message.create_worldtrade.sold": "Vendiste %s objeto(s) por %s créditos."
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "III",
+    "IBI",
+    "III"
+  ],
+  "key": {
+    "I": "minecraft:iron_ingot",
+    "B": "minecraft:barrel"
+  },
+  "result": {
+    "id": "create_worldtrade:trade_station",
+    "count": 1
+  }
+}

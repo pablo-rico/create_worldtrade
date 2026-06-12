@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "create_worldtrade:block/trade_station" }
+  }
+}
